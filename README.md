@@ -82,7 +82,3 @@ Other things on the list:
 - Scope idempotency keys per client/API key and expire them after e.g. 24 h
 - Add `GET /accounts/{id}/transactions`, plus authentication and authorization (today anyone can move money from any account)
 - Add a currency to accounts if more than INR is ever needed
-
-## How I used the coding agent
-
-<!-- TODO: fill in yourself: what you asked the agent for, and what you changed or threw away. -->
